@@ -1,6 +1,6 @@
 # AIKernelMCPClient
 
-AIKernelMCPClient is a .NET 10 sample that demonstrates how a .NET MAUI application can use Microsoft Agent Framework and the Model Context Protocol (MCP) to let a chat model inspect and control a lighting service.
+AIKernelMCPClient is a .NET 11 sample that demonstrates how a .NET MAUI application can use Microsoft Agent Framework and the Model Context Protocol (MCP) to let a chat model inspect and control a lighting service.
 
 ![Executing a command](ReadMeImages/SimpleCommand.png)
 
@@ -98,7 +98,8 @@ Each executable has its own process-local `House.Instance`. The authoritative st
 
 ### Prerequisites
 
-- .NET 10 SDK and the workloads required for .NET MAUI.
+- .NET 11 SDK and the workloads required for .NET MAUI.
+- MAUI minimum platforms: Android 7.0 (API 24), iOS 15.0, Mac Catalyst 17.0, and Windows 10 version 1809.
 - Windows when running `Lights.WpfHouse`.
 - A chat-completion endpoint compatible with the configuration in `MicrosoftAgentsService`.
 - A trusted ASP.NET Core development HTTPS certificate for the local API.
